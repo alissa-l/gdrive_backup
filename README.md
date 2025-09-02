@@ -71,8 +71,8 @@ gdrive_backup decrypt --file ./backup_2025-01-01.tar.gz.gpg
 
 ## Author notes
 
-m aware this tool doesn't cover all possible use cases or every best practice, but it fits my personal workflow perfectly.
+Im aware this tool doesn't cover all possible use cases or every best practice, but it fits my personal workflow perfectly.
 
-While other tools and scripts can achieve the same goal, I wanted something small and reliable with a codebase I could fully understand. I encourage you to read the source code to understand what this tool does before using it with your own data.
+While other tools(even rclone itself) and scripts can achieve the same goal, I wanted something small and reliable with a codebase I could fully understand. I encourage you to read the source code to understand what this tool does before using it with your own data.
 
 My main motivation was to take full advantage of my available Google Drive space without storing unencrypted sensitive files or needing to run a chain of commands for a simple task.
